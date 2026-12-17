@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071a2e">
+<title>Graduación 2021–2027 · Escuela Primaria Morelos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+
+<!-- Fondo de video fijo -->
+<div class="bg" aria-hidden="true">
+  <video id="bgv" muted loop playsinline preload="auto" poster="assets/poster-fondo.jpg">
+    <source src="assets/fondo-cinematografico.mp4" type="video/mp4">
+  </video>
+  <div class="bg__tint"></div>
+</div>
+
+<!-- Apertura (permite iniciar la música) -->
+<div class="intro" id="intro">
+  <img src="assets/escuela-morelos-logo.webp" alt="" width="300" height="300">
+  <p class="kicker">Escuela Primaria Morelos</p>
+  <p class="intro__t">Estás invitado<br>a nuestra graduación</p>
+  <button class="btn btn--solid" id="open" type="button">Abrir invitación</button>
+  <small>Se reproducirá música</small>
+</div>
+
+<main class="page" id="top">
+
+<!-- PORTADA -->
+<header class="hero">
+  <img class="hero__logo reveal" src="assets/escuela-morelos-logo.webp" alt="Logotipo de la Escuela Primaria Morelos" width="300" height="300">
+  <p class="inst reveal"><b>Escuela Primaria Morelos</b><em>Transformar educando</em></p>
+  <h1 class="hero__title reveal"><img src="assets/titulo.webp" alt="Nuestra Graduación"></h1>
+  <figure class="frame reveal">
+    <img src="assets/foto-generacion-20-alumnos.webp" alt="Fotografía grupal de los 20 alumnos de la generación 2021–2027 con sus maestros" width="1664" height="945" fetchpriority="high">
+  </figure>
+  <img class="gen reveal" src="assets/generacion.webp" alt="Generación 2021 – 2027">
+  <span class="scroll" aria-hidden="true"><i></i></span>
+</header>
+
+<!-- MENSAJE -->
+<section class="msg">
+<div class="scrollp reveal"><div class="scrollp__in">
+  <p class="kicker reveal">Con cariño</p>
+  <h2 class="reveal">Hoy termina una etapa llena de descubrimientos</h2>
+  <p class="reveal">Hoy termina una etapa llena de descubrimientos, juegos y amistades. Nos llevamos las enseñanzas de quienes nos guiaron, las risas compartidas y los recuerdos que crecerán con nosotros.</p>
+  <p class="reveal">Gracias a nuestras familias y maestros por acompañarnos en cada paso. Hoy celebramos lo que hemos logrado y todo lo que está por venir.</p>
+  <p class="msg__end reveal">Queremos compartir contigo este momento tan especial.</p>
+</div></div>
+</section>
+
+<!-- FECHA -->
+<section class="sec fecha">
+  <p class="kicker reveal">Sábado</p>
+  <p class="fecha__num reveal">17</p>
+  <p class="fecha__mes reveal">de julio de 2027</p>
+  <span class="rule reveal"></span>
+  <p class="fecha__hora reveal">10:00 <small>a. m.</small></p>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="sec lugar">
+  <svg class="pin reveal" viewBox="0 0 24 32" width="40" height="52" aria-hidden="true"><path d="M12 1C5.9 1 1 5.8 1 11.8 1 19.6 12 31 12 31s11-11.4 11-19.2C23 5.8 18.1 1 12 1z" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="12" cy="11.8" r="4" fill="currentColor"/></svg>
+  <p class="kicker reveal">Auditorio IMAC</p>
+  <address class="reveal">Av. Adolfo Ruiz Cortines 2903<br>Col. Obrero Campesina<br>Xalapa, Veracruz</address>
+  <a class="mapa reveal" id="btn-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Auditorio+IMAC+Av.+Adolfo+Ruiz+Cortines+2903+Obrero+Campesina+Xalapa+Veracruz"><img src="assets/btn-ubicacion.webp" alt="Ver ubicación"></a>
+</section>
+
+<!-- CUENTA REGRESIVA -->
+<section class="sec cuenta" aria-label="Cuenta regresiva">
+  <p class="kicker reveal">Faltan</p>
+  <div class="cd reveal" id="cd" role="timer" aria-live="off">
+    <div><b id="cd-d">000</b><span>días</span></div>
+    <div><b id="cd-h">00</b><span>horas</span></div>
+    <div><b id="cd-m">00</b><span>min</span></div>
+    <div><b id="cd-s">00</b><span>seg</span></div>
+  </div>
+  <p class="cd__done" id="cd-done" hidden>Hoy es el gran día</p>
+</section>
+
+<!-- CIERRE -->
+<footer class="sec cierre">
+  <p class="cierre__t reveal">¡Te esperamos!</p>
+  <span class="rule reveal"></span>
+  <p class="cierre__s reveal">Generación 2021 — 2027<br>Escuela Primaria Morelos<br><em>Transformar educando</em></p>
+</footer>
+</main>
+
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Reproducir música"><img src="assets/btn-musica.webp" alt=""><i aria-hidden="true"></i></button>
+<audio id="audio" src="assets/musica-demo.mp3" preload="auto" loop></audio>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+INVITACIÓN DEMOSTRATIVA — ESCUELA PRIMARIA MORELOS (Generación 2021–2027)
+
+CÓMO ABRIRLA
+1. Extrae el ZIP completo.
+2. Abre index.html en Chrome, Edge, Safari o Firefox (doble clic). No requiere servidor.
+
+PUBLICAR EN GITHUB PAGES
+Sube la carpeta tal cual a un repositorio y activa Pages (rama main, carpeta raíz).
+
+CONTENIDO
+index.html · css/styles.css · js/app.js · assets/ (logo, lettering, fotografía, video, música, tipografías locales)
+
+NOTAS
+- Todos los datos y la dirección son ficticios y demostrativos.
+
+- La música no inicia sola: se activa con el botón flotante.
+- El MP3 de muestra es una pista de Coldplay: úsala solo para evaluación privada; para publicar o vender reemplázala por música con licencia (archivo assets/musica-demo.mp3).
+- Tipografías (SIL OFL, incluidas): Fraunces, Figtree, Pinyon Script.
