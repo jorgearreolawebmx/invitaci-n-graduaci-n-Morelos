@@ -21,12 +21,11 @@ function play(){var p=a.play();return p&&p.then?p.then(function(){state(true);re
 mb.addEventListener("click",function(){if(a.paused){play()}else{a.pause();state(false)}});
 a.addEventListener("pause",function(){state(false)});a.addEventListener("play",function(){state(true)});
 
-/* Apertura: el navegador exige un toque para permitir el audio */
+/* Apertura: la invitación solo se abre al tocar el botón (nunca automáticamente) */
 function enter(){intro.classList.add("out");document.body.classList.remove("locked");
   var pv=v.play();if(pv&&pv.catch)pv.catch(function(){})}
 $("open").addEventListener("click",function(){play();enter()});
 v.play&&v.play().catch(function(){});
-play().then(function(ok){if(ok)enter()});
 
 /* Cuenta regresiva: 17 jul 2027, 10:00 (hora centro de México, UTC-6) */
 var target=new Date("2027-07-17T10:00:00-06:00").getTime();
